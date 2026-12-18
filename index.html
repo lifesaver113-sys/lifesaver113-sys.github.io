@@ -1167,7 +1167,7 @@ function startTestMode() {
     currentCategoryKey = '';
     var all = getAllQuestionsFlat();
     var shuffled = shuffleArray(all);
-    var count = Math.min(10, shuffled.length);
+    var count = Math.min(20, shuffled.length);
     activeQuestions = shuffled.slice(0, count);
     resetQuizState();
     saveState();
